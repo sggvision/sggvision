@@ -59,6 +59,15 @@ CIEES 2026 — Accepted and presented; publication pending.
 
 St. Cyril and St. Methodius University of Veliko Tarnovo, Bulgaria.
 
+## Professional Development
+
+**Anthropic — 12 certificates of completion**
+
+- AI engineering: [Claude with the Anthropic API](https://verify.skilljar.com/c/qqsognp6uh2o), [Claude Code in Action](https://verify.skilljar.com/c/rivtsbr9pfkh)
+- Cloud AI: [Claude with Google Vertex AI](https://verify.skilljar.com/c/r85kxya8ad6w), [Claude with Amazon Bedrock](https://verify.skilljar.com/c/3kmx4yr3w532)
+- MCP: [Introduction to Model Context Protocol](https://verify.skilljar.com/c/g2t6dbqc5vdc), [Model Context Protocol: Advanced Topics](https://verify.skilljar.com/c/3qskegoz32ct)
+- AI fluency and education: AI Fluency: Framework & Foundations; AI Fluency for educators; AI Fluency for students; AI Fluency for nonprofits; Teaching the AI Fluency Framework; Claude 101.
+
 ## Academic Profiles
 
 [ORCID](https://orcid.org/0009-0009-8473-6712) · [Google Scholar](https://scholar.google.com/citations?user=Fkndj8cAAAAJ) · [Scopus](https://www.scopus.com/authid/detail.uri?authorId=60415514800) · [Web of Science](https://www.webofscience.com/wos/author/record/RQA-4322-2026) · [ResearchGate](https://www.researchgate.net/profile/Stefan-Georgiev-17)
