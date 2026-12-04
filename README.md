@@ -37,6 +37,11 @@ E. Petkov and S. Georgiev
 
 CIEES 2026 — Accepted and presented; publication pending.
 
+## Conferences & Academic Events
+
+- **CIEES 2026**, 25–27 November 2026, Hisarya, Bulgaria — participation with the paper HBC-Med v2 (Stefan Georgiev and Emiliyan Petkov).
+- **STAR Colloquium 2026**, 27 May 2026, University of Ruse — participation with an extended abstract on decentralized models for secure and intelligent medical data management through hybrid blockchain architectures (English descriptive translation).
+
 ## Technical Expertise
 
 | Domain | Technologies and Methods |
